@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent vs Buy Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rent vs Buy Calculator</h1>
+            <p class="subtitle">Compare the financial impact of renting versus buying a home</p>
+        </header>
+
+        <div class="calculator-wrapper">
+            <div class="input-section">
+                <h2>Input Your Details</h2>
+                
+                <div class="input-group">
+                    <label for="monthlyRent">Monthly Rent ($)</label>
+                    <input type="number" id="monthlyRent" value="2000" min="0" step="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="homePrice">Home Purchase Price ($)</label>
+                    <input type="number" id="homePrice" value="400000" min="0" step="10000">
+                </div>
+
+                <div class="input-group">
+                    <label for="downPayment">Down Payment ($)</label>
+                    <input type="number" id="downPayment" value="80000" min="0" step="1000">
+                </div>
+
+                <div class="input-group">
+                    <label for="downPaymentPercent">Down Payment (%)</label>
+                    <input type="number" id="downPaymentPercent" value="20" min="0" max="100" step="1">
+                </div>
+
+                <div class="input-group">
+                    <label for="interestRate">Annual Interest Rate (%)</label>
+                    <input type="number" id="interestRate" value="6.5" min="0" max="20" step="0.1">
+                </div>
+
+                <div class="input-group">
+                    <label for="loanTerm">Loan Term (years)</label>
+                    <input type="number" id="loanTerm" value="30" min="1" max="50" step="1">
+                </div>
+
+                <div class="input-group">
+                    <label for="propertyTax">Annual Property Tax ($)</label>
+                    <input type="number" id="propertyTax" value="4000" min="0" step="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="homeInsurance">Annual Home Insurance ($)</label>
+                    <input type="number" id="homeInsurance" value="1200" min="0" step="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="maintenance">Annual Maintenance (% of home value)</label>
+                    <input type="number" id="maintenance" value="1" min="0" max="10" step="0.1">
+                </div>
+
+                <div class="input-group">
+                    <label for="hoaFees">Monthly HOA Fees ($)</label>
+                    <input type="number" id="hoaFees" value="0" min="0" step="10">
+                </div>
+
+                <div class="input-group">
+                    <label for="rentIncrease">Annual Rent Increase (%)</label>
+                    <input type="number" id="rentIncrease" value="3" min="0" max="20" step="0.1">
+                </div>
+
+                <div class="input-group">
+                    <label for="homeAppreciation">Annual Home Appreciation (%)</label>
+                    <input type="number" id="homeAppreciation" value="3" min="-10" max="20" step="0.1">
+                </div>
+
+                <div class="input-group">
+                    <label for="investmentReturn">Expected Investment Return (%)</label>
+                    <input type="number" id="investmentReturn" value="7" min="0" max="20" step="0.1">
+                    <small>Return on money saved by renting</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="timeHorizon">Time Horizon (years)</label>
+                    <input type="number" id="timeHorizon" value="5" min="1" max="50" step="1">
+                </div>
+
+                <div class="input-group">
+                    <label for="taxRate">Marginal Tax Rate (%)</label>
+                    <input type="number" id="taxRate" value="22" min="0" max="50" step="1">
+                    <small>For mortgage interest deduction</small>
+                </div>
+
+                <button id="calculateBtn" class="calculate-btn">Calculate</button>
+            </div>
+
+            <div class="results-section">
+                <h2>Results</h2>
+                <div id="results" class="results-container">
+                    <p class="placeholder">Enter your details and click "Calculate" to see results</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
+
